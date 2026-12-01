@@ -95,8 +95,8 @@ const CmmcScreen = () => {
   return (
     <>
       <SEO
-        title="CMMC 2.0 Compliance & Certification Readiness | Spartan Cyber Security"
-        description="CMMC consulting services for federal contractors: gap assessments, SSP and POA&M development, and an SPRS readiness checklist for CMMC Level 2."
+        title="CMMC 2.0 Compliance Assessment | CMMC Level 2 Consulting"
+        description="CMMC readiness and consulting services for Level 2: assessment preparation, documentation, evidence requirements, SPRS checklist, free 2.0 policy templates."
         url="https://spartan-cs.com/cmmc"
         schema={[
           cmmcServiceSchema,

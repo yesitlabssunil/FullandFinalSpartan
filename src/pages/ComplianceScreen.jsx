@@ -232,31 +232,31 @@ const ComplianceScreen = () => {
   }
 
 
-const breadcrumbSchema = {
-  "@type": "BreadcrumbList",
-  "@id": "https://spartan-cs.com/compliance-systems#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home Page",
-      "item": "https://spartan-cs.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Compliance Systems",
-      "item": "https://spartan-cs.com/compliance-systems"
-    }
-  ]
-};
+  const breadcrumbSchema = {
+    "@type": "BreadcrumbList",
+    "@id": "https://spartan-cs.com/compliance-systems#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home Page",
+        "item": "https://spartan-cs.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Compliance Systems",
+        "item": "https://spartan-cs.com/compliance-systems"
+      }
+    ]
+  };
 
 
   return (
     <>
       <SEO
-        title="NIST Compliance Services | Spartan Cyber Security"
-        description="Compliance consulting services for federal contractors: NIST SP 800-171 gap assessments, risk assessments, policies, SSP development and continuous monitoring."
+        title="NIST Compliance Services | Compliance Consulting Services Firm"
+        description="Regulatory compliance services with assessment, NIST guidance, DFARS cybersecurity requirements, and  CUI protection for defense contractors."
         url="https://spartan-cs.com/compliance-systems"
         schema={[
           complianceSystemsSchema,

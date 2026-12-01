@@ -164,32 +164,31 @@ const SecurityScreen = () => {
   };
 
 
-const breadcrumbSchema = {
-  "@type": "BreadcrumbList",
-  "@id": "https://spartan-cs.com/microsoft-365-security#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home Page",
-      "item": "https://spartan-cs.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Microsoft 365 Security",
-      "item": "https://spartan-cs.com/microsoft-365-security"
-    }
-  ]
-};
+  const breadcrumbSchema = {
+    "@type": "BreadcrumbList",
+    "@id": "https://spartan-cs.com/microsoft-365-security#breadcrumb",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home Page",
+        "item": "https://spartan-cs.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Microsoft 365 Security",
+        "item": "https://spartan-cs.com/microsoft-365-security"
+      }
+    ]
+  };
 
 
   return (
     <>
       <SEO
-        title="Microsoft 365 CMMC Implementation | Spartan Cyber Security"
-        description="Implement Microsoft 365 security controls mapped to NIST SP 800-171 and CMMC 2.0, including cybersecurity risk assessment,identity protection, access control, logging and audit-ready evidence."
-        url="https://spartan-cs.com/microsoft-365-security"
+        title="Microsoft 365 CMMC Implementation | NIST 800-171 SSP Template"
+        description="Microsoft 365 CMMC implementation for NIST 800-171 compliance, consulting, and assessment, plus a System Security Plan (SSP) template and policy templates."
         schema={[microsoft365SecuritySchema, securityFaqSchema, breadcrumbSchema]}
       />
       <Header />
@@ -206,8 +205,8 @@ const breadcrumbSchema = {
                 <span>MICROSOFT 365 SECURITY</span>
               </div>
               <h1 className="blog-hero-title">
-                Hardened Microsoft 365 Security <br />
-                for Federal Contractors.
+                Microsoft 365 Security for CMMC Implementation <br />
+                {/* for Federal Contractors. */}
               </h1>
               <p className="blog-hero-subtitle">
                 GCC High migration, CUI enclaves and audit-ready Microsoft 365
@@ -926,17 +925,15 @@ const breadcrumbSchema = {
                   return (
                     <div
                       key={item?.id}
-                      className={`faq-accordion-row ${
-                        isOpen ? "is-expanded" : ""
-                      }`}
+                      className={`faq-accordion-row ${isOpen ? "is-expanded" : ""
+                        }`}
                       onClick={() => toggleFaq(item?.id)}
                     >
                       <div className="faq-row-trigger-line">
                         <h3 className="faq-question-text">{item?.question}</h3>
                         <div
-                          className={`faq-toggle-circle-indicator ${
-                            isOpen ? "active-minus" : "inactive-plus"
-                          }`}
+                          className={`faq-toggle-circle-indicator ${isOpen ? "active-minus" : "inactive-plus"
+                            }`}
                         >
                           {isOpen ? (
                             /* Minus SVG Icon */

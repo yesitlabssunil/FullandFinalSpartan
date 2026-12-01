@@ -176,8 +176,8 @@ const HomeScreen = () => {
   return (
     <>
       <SEO
-        title="CMMC Compliance Consultant | Spartan Cyber Security"
-        description="CMMC compliance consultant helping defense contractors achieve CMMC 2.0 and NIST 800-171 certification with audit-ready, evidence-driven security programs."
+        title="CMMC Compliance and Consulting Services | Cybersecurity Governance"
+        description="CMMC compliance and cybersecurity consulting services for government contractors. Strengthen cybersecurity governance and get audit-ready. Talk to experts."
         url="https://spartan-cs.com"
         schema={[professionalServiceSchema, faqSchema]}
       />
