@@ -886,9 +886,9 @@ const CmmcScreen = () => {
                 alt="Spartan Cyber Security Logo"
                 className="signature-logo me-3"
               />
-              {/* <span className="signature-brand-text">
+              <span className="signature-brand-text">
                 operates at that level.
-              </span> */}
+              </span>
             </div>
           </div>
         </section>

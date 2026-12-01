@@ -909,7 +909,7 @@ export default function ResourceScreen() {
             {/* Pill Badge Element */}
             <div className="cta-mini-badge">
               <span className="badge-dot-indicator" />
-              <span className="badge-label-text">Apply These Resources</span>
+              <span className="badge-label-text">Apply These  Policies</span>
             </div>
 
             {/* Central Text Messages Group */}

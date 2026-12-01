@@ -372,7 +372,7 @@ const HomeScreen = () => {
                 loading="lazy"
                 width="22"
                 height="22"
-                src="images/missing-evidence.svg"
+                src="images/Vector.svg"
                 alt="Missing evidence"
               />
             </div>
