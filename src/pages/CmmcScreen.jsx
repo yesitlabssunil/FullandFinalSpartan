@@ -117,9 +117,9 @@ const CmmcScreen = () => {
                 <span>CMMC 2.0</span>
               </div>
               <h1 className="blog-hero-title custom-hero-lh">
-                CMMC 2.0 Executive Readiness
+                CMMC 2.0 Compliance Assessment
                 <br />
-                Without Noise
+                Readiness
               </h1>
               <p className="blog-hero-subtitle max-w-780">
                 Principal-led advisory support for defense contractors preparing

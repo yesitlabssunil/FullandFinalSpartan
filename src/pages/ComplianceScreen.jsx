@@ -275,8 +275,8 @@ const ComplianceScreen = () => {
                 <span>Compliance Systems</span>
               </div>
               <h1 className="blog-hero-title">
-                One Program Every Framework
-                <br /> that Matters to Your Contracts.
+                NIST DFARS CUI Compliance
+                <br /> Consulting Services
               </h1>
               <p className="blog-hero-subtitle">
                 From CMMC 2.0 to NIST 800-171, DFARS, and FedRAMP – We engineer
