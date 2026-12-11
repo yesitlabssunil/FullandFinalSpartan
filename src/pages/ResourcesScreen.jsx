@@ -305,8 +305,8 @@ export default function ResourceScreen() {
   return (
     <>
       <SEO
-        title="CMMC 2.0 & Compliance Policies | Spartan Cyber Security"
-        description="Browse CMMC 2.0 and NIST 800-171 policy templates, guides and compliance updates for federal contractors."
+        title="CMMC 2.0 Compliance Resources | NIST 800-171 Policy Templates"
+        description="CMMC 2.0 compliance resources including NIST 800-171 policy templates, guides, checklists, and updates for federal contractors preparing for assessment."
         url="https://spartan-cs.com/policies"
         schema={[
           resourcesPageSchema,
@@ -335,8 +335,8 @@ export default function ResourceScreen() {
           </div>
 
           <h1 className="hero-display-title">
-            Guides, Checklists, Case Studies <br className="hide-on-mobile" />{" "}
-            and Coverage.
+           CMMC 2.0 Compliance Resources for Contractors <br className="hide-on-mobile" />{" "}
+            {/* and Coverage. */}
           </h1>
 
           <p className="hero-display-subtitle">
@@ -714,9 +714,9 @@ export default function ResourceScreen() {
       {/* =========================================================================
           SECTION 3: ARTICLES / INSIGHTS GRID (References: Section3.jpg)
           ========================================================================= */}
-      <section className="resource-insights-section">
+      {/* <section className="resource-insights-section">
         <div className="section-inner-content">
-          {/* Centered Section Header */}
+          
           <div className="insights-header-container">
             <div className="insights-mini-badge">
               <span className="badge-dot-indicator" />
@@ -729,7 +729,7 @@ export default function ResourceScreen() {
 
           <BlogHorizontalScroll items={resourceData?.resources?.cards || []} />
         </div>
-      </section>
+      </section> */}
 
       {/* =========================================================================
           SECTION 7: AWARDS & RECOGNITION GRID (References: Section7.jpg)

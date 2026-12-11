@@ -200,8 +200,8 @@ const IndustriesScreen = () => {
   return (
     <>
       <SEO
-        title="CMMC 2.0 Compliance by Industry | Spartan Cyber Security"
-        description="CMMC 2.0 compliance by industry — sector-specific guidance for manufacturing, aerospace, and defense supply chain contractors pursuing certification."
+        title="CMMC 2.0 Compliance by Industry | Defense Contractor Sectors"
+        description="CMMC 2.0 compliance by industry with sector guidance for manufacturing, aerospace, and defense supply chain contractors preparing for certification."
         url="https://spartan-cs.com/industries"
         schema={[
           industryFaqSchema

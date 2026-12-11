@@ -216,6 +216,7 @@
   .form-field input[type="text"],
   .form-field input[type="email"],
   .form-field input[type="tel"],
+   .form-field input[type="url"],
   .form-field select,
   .form-field textarea {
     width: 100%;

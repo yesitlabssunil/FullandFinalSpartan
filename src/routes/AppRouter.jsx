@@ -14,7 +14,9 @@ const ContactScreen = lazy(() => import("../pages/ContactScreen"));
 const ApproachScreen = lazy(() => import("../pages/ApproachScreen"));
 const ComplianceScreen = lazy(() => import("../pages/ComplianceScreen"));
 const IndustriesScreen = lazy(() => import("../pages/IndustriesScreen"));
+// const SecurityScreen = lazy(() => import("../pages/SecurityScreen"));
 const SecurityScreen = lazy(() => import("../pages/SecurityScreen"));
+// const CmmcScreen = lazy(() => import("../pages/CmmcScreen"));
 const CmmcScreen = lazy(() => import("../pages/CmmcScreen"));
 const ResourcesScreen = lazy(() => import("../pages/ResourcesScreen"));
 const AboutScreen = lazy(() => import("../pages/AboutScreen"));
@@ -37,7 +39,8 @@ const AppRouter = () => (
 
         <TrailingSlashRedirect>
             {/* ========== SHIVM NEW CHANGES START ========== */}
-            <Suspense fallback={null}>
+            {/* <Suspense fallback={null}> */}
+            <Suspense fallback={<div>Loading...</div>}>
             {/* ========== SHIVM NEW CHANGES END ========== */}
             <Routes>
                 <Route path="/" element={

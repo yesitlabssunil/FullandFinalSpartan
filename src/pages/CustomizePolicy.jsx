@@ -161,49 +161,135 @@ const CustomizePolicy = () => {
         }));
     };
 
-    const validateForm = () => {
-        // if (!formData.policyDocument) return "Please select a Policy to Customize.";
-        // if (!formData.desiredDeliveryFormat) return "Please select a Customization Scope.";
-        // if (!formData.primaryOrganizationName.trim()) return "Please enter your Company / Organization Name.";
-        // if (!formData.doingBusinessAs.trim()) return "Please enter Industry / Business Type.";
-        // if (!formData.primaryIndustry.trim()) return "Please enter Company Website.";
-        // if (!formData.companySize) return "Please select Company Size.";
-        // if (formData.customizationsNeeded.length === 0) return "Please select at least one item for Customization Requirements.";
-        // if (!formData.fullName.trim()) return "Please enter your Full Name.";
-        // if (!formData.jobTitle.trim()) return "Please enter your Job Title.";
-        // if (!formData.businessEmail.trim()) return "Please enter your Business Email.";
-        // if (!formData.phoneNumber.trim()) return "Please enter your Phone Number.";
-        // return null;
+    const validateWebsite = (website) => {
+    if (!website || !website.trim()) {
+        return "Please enter your Company Website.";
+    }
 
-        const isFormValid =
-            formData.policyDocument.length > 0 &&
-            formData.desiredDeliveryFormat &&
-            formData.primaryOrganizationName.trim() &&
-            formData.doingBusinessAs.trim() &&
-            formData.primaryIndustry.trim() &&
-            formData.companySize &&
-            formData.frameworks.length > 0 &&
-            formData.customizationsNeeded.length > 0 &&
-            formData.fullName.trim() &&
-            formData.jobTitle.trim() &&
-            formData.businessEmail.trim() &&
-            formData.phoneNumber.trim()
+    const value = website.trim();
 
-        if (!isFormValid) {
-            return "Please fill all required fields with *";
+    // Reject spaces and invalid URL formats
+    if (/\s/.test(value)) {
+        return "Please enter a valid website URL.";
+    }
+
+    try {
+        const url = new URL(
+            /^https?:\/\//i.test(value) ? value : `https://${value}`
+        );
+
+        // Only HTTP and HTTPS protocols are allowed
+        if (!["http:", "https:"].includes(url.protocol)) {
+            return "Only valid HTTP or HTTPS website links are allowed.";
         }
 
-        // Email validation
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        // Require a valid domain with at least one dot
+        const hostname = url.hostname;
 
-        if (!emailRegex.test(formData.businessEmail.trim())) {
-            return "Please enter a valid business email address.";
+        if (
+            !hostname ||
+            !hostname.includes(".") ||
+            hostname.startsWith(".") ||
+            hostname.endsWith(".") ||
+            hostname.split(".").some(part => !part)
+        ) {
+            return "Please enter a valid website URL.";
+        }
+
+        // Validate domain labels
+        const domainRegex =
+            /^(?=.{1,253}$)(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,63}$/;
+
+        if (!domainRegex.test(hostname)) {
+            return "Please enter a valid website URL.";
         }
 
         return null;
 
-        // return isFormValid;
-    };
+    } catch {
+        return "Please enter a valid website URL.";
+    }
+};
+
+    // const validateForm = () => {
+    //     // if (!formData.policyDocument) return "Please select a Policy to Customize.";
+    //     // if (!formData.desiredDeliveryFormat) return "Please select a Customization Scope.";
+    //     // if (!formData.primaryOrganizationName.trim()) return "Please enter your Company / Organization Name.";
+    //     // if (!formData.doingBusinessAs.trim()) return "Please enter Industry / Business Type.";
+    //     // if (!formData.primaryIndustry.trim()) return "Please enter Company Website.";
+    //     // if (!formData.companySize) return "Please select Company Size.";
+    //     // if (formData.customizationsNeeded.length === 0) return "Please select at least one item for Customization Requirements.";
+    //     // if (!formData.fullName.trim()) return "Please enter your Full Name.";
+    //     // if (!formData.jobTitle.trim()) return "Please enter your Job Title.";
+    //     // if (!formData.businessEmail.trim()) return "Please enter your Business Email.";
+    //     // if (!formData.phoneNumber.trim()) return "Please enter your Phone Number.";
+    //     // return null;
+
+    //     const isFormValid =
+    //         formData.policyDocument.length > 0 &&
+    //         formData.desiredDeliveryFormat &&
+    //         formData.primaryOrganizationName.trim() &&
+    //         formData.doingBusinessAs.trim() &&
+    //         formData.primaryIndustry.trim() &&
+    //         formData.companySize &&
+    //         formData.frameworks.length > 0 &&
+    //         formData.customizationsNeeded.length > 0 &&
+    //         formData.fullName.trim() &&
+    //         formData.jobTitle.trim() &&
+    //         formData.businessEmail.trim() &&
+    //         formData.phoneNumber.trim()
+
+    //     if (!isFormValid) {
+    //         return "Please fill all required fields with *";
+    //     }
+
+    //     // Email validation
+    //     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    //     if (!emailRegex.test(formData.businessEmail.trim())) {
+    //         return "Please enter a valid business email address.";
+    //     }
+
+    //     return null;
+
+    //     // return isFormValid;
+    // };
+
+    const validateForm = () => {
+    const isFormValid =
+        formData.policyDocument.length > 0 &&
+        formData.desiredDeliveryFormat &&
+        formData.primaryOrganizationName.trim() &&
+        formData.doingBusinessAs.trim() &&
+        formData.primaryIndustry.trim() &&
+        formData.companySize &&
+        formData.frameworks.length > 0 &&
+        formData.customizationsNeeded.length > 0 &&
+        formData.fullName.trim() &&
+        formData.jobTitle.trim() &&
+        formData.businessEmail.trim() &&
+        formData.phoneNumber.trim();
+
+    if (!isFormValid) {
+        return "Please fill all required fields with *";
+    }
+
+    // Email validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailRegex.test(formData.businessEmail.trim())) {
+        return "Please enter a valid business email address.";
+    }
+
+    // Company Website validation
+    const websiteError = validateWebsite(formData.primaryIndustry);
+
+    if (websiteError) {
+        return websiteError;
+    }
+
+    return null;
+};
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -222,9 +308,9 @@ const CustomizePolicy = () => {
 
         let companyWebsite = formData.primaryIndustry.trim();
 
-        if (companyWebsite && !/^https?:\/\//i.test(companyWebsite)) {
-            companyWebsite = `https://${companyWebsite}`;
-        }
+        if (!/^https?:\/\//i.test(companyWebsite)) {
+                companyWebsite = `https://${companyWebsite}`;
+         }
 
         const payload = new FormData();
 
@@ -234,6 +320,7 @@ const CustomizePolicy = () => {
             payload.append("policy_to_customize[]", policy);
         });
         payload.append("customization_scope", formData.desiredDeliveryFormat);
+       
 
         // Section 02 - Organization
         payload.append("company_name", formData.primaryOrganizationName);
@@ -571,7 +658,14 @@ const CustomizePolicy = () => {
                                 </div>
                                 <div className="form-field">
                                     <label>Company Website <span className='star'>*</span></label>
-                                    <input type="text" name="primaryIndustry" placeholder="www.example.com" value={formData.primaryIndustry} onChange={handleInputChange} />
+                                    {/* <input type="text" name="primaryIndustry" placeholder="www.example.com" value={formData.primaryIndustry} onChange={handleInputChange} /> */}
+                                    <input
+                                        type="url"
+                                        name="primaryIndustry"
+                                        placeholder="www.example.com"
+                                        value={formData.primaryIndustry}
+                                        onChange={handleInputChange}
+                                    />
                                 </div>
                                 <div className="form-field">
                                     <label>Company Size <span className='star'>*</span></label>

@@ -189,8 +189,8 @@ const ApproachScreen = () => {
   return (
     <>
       <SEO
-        title="Our CMMC & Compliance Approach | Spartan Cyber Security"
-        description="Cybersecurity compliance approach built on governance-first principles, turning CMMC 2.0 and NIST 800-171 requirements into audit-ready operational security."
+        title="Cybersecurity Compliance Approach | CMMC 2.0 NIST Governance"
+        description="Our cybersecurity compliance approach puts governance first, turning CMMC 2.0 and NIST 800-171 requirements into audit-ready security operations."
         url="https://spartan-cs.com/approach"
         schema={[
           approachFaqSchema
@@ -206,7 +206,7 @@ const ApproachScreen = () => {
                 <Link to="/" style={{ textDecoration: "none" }}> <span style={{ color: "white" }}>Home</span></Link> <span className="separator">|</span>{" "}
                 <span>Approach</span>
               </div>
-              <h1 className="blog-hero-title">A method, not a checklist.</h1>
+              <h1 className="blog-hero-title">Our Cybersecurity Compliance Approach for CMMC</h1>
               <p className="blog-hero-subtitle">
                 Three operating disciplines and a disciplined four-stage program
                 - engineered to assessor expectations and operated by your team

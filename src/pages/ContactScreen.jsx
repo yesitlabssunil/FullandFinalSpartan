@@ -135,8 +135,8 @@ const ContactScreen = () => {
   return (
     <>
       <SEO
-        title="Contact Spartan Cyber Security | CMMC & Compliance Experts"
-        description="Contact Spartan Cyber Security to discuss CMMC 2.0 readiness, NIST SP 800-171 compliance, cybersecurity, audit preparation, and your organization's security needs."
+        title="Contact Spartan Cyber Security | Cybersecurity Consulting Firm"
+        description="Contact our team to discuss CMMC 2.0 readiness, NIST SP 800-171 compliance, cybersecurity consulting services, and audit preparation for your organization."
         url="https://spartan-cs.com/contact-us"
       />
       <Header />
@@ -150,7 +150,7 @@ const ContactScreen = () => {
                 <span>Contact Us</span>
               </div>
               <h1 className="blog-hero-title">
-                Schedule your strategic compliance review.
+                Contact Us
               </h1>
               <p className="blog-hero-subtitle">
                 A 45-minute working session with our senior team to map your

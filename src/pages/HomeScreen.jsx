@@ -1290,13 +1290,13 @@ const HomeScreen = () => {
 
       </section>
 
-      <section className="resources-section conpad">
+      {/* <section className="resources-section conpad">
         <div className="text-center section-header-margin">
-          {/* ========== SHIVM NEW CHANGES START ========== */}
+     
           <span className="badge-red-pill">
             <span className="dot-red"></span>POLICIES
           </span>
-          {/* ========== SHIVM NEW CHANGES END ========== */}
+   
           <h2>
             {homeData?.resources?.title || "Compliance Intelligence that Keeps You Ahead"}
           </h2>
@@ -1308,14 +1308,14 @@ const HomeScreen = () => {
 
         <BlogHorizontalScroll items={safeArray(homeData?.resources?.cards)} />
 
-        {/* ========== SHIVM NEW CHANGES START ========== */}
+    
         <div className="policies-footer-action text-center">
           <Link to="/policies" className="btn-browse-policies">
             Browse all Policies <span className="arrow-icon">&rarr;</span>
           </Link>
         </div>
-        {/* ========== SHIVM NEW CHANGES END ========== */}
-      </section>
+    
+      </section> */}
 
       <section className="faq-section">
         <div className="faq-left-block">

@@ -649,21 +649,21 @@ const ResourceDetailScreen = () => {
           )}
         </nav>
 
-        <section className="resource-insights-section">
+        {/* <section className="resource-insights-section">
           <div className="section-inner-content">
-            {/* Centered Section Header */}
+           
             <h2
               className="insights-main-title"
               style={{ marginBottom: "30px" }}
             >
               {resourceDetailScreenData?.blogData?.mainTitle}
             </h2>
-            {/* </div> */}
+            
 
 
             <BlogHorizontalScroll items={resourceDetailScreenData?.blogData?.cards} />
           </div>
-        </section>
+        </section> */}
 
       </div>
       <Footer />

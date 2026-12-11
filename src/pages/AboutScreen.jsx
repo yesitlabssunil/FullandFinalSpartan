@@ -70,8 +70,8 @@ const AboutScreen = () => {
   return (
     <>
       <SEO
-        title="About Spartan Cyber Security | CMMC & Cybersecurity Experts"
-        description="Spartan Cyber Security is an executive advisory firm helping federal contractors strengthen cybersecurity, compliance and audit readiness."
+        title="About Spartan Cyber Security | Cybersecurity Governance Firm"
+        description="Executive advisory firm helping government contractors with cybersecurity governance, CMMC readiness, and audit preparation under NIST 800-171."
         url="https://spartan-cs.com/about"
         schema={raphaelWarrenSchema}
       />
