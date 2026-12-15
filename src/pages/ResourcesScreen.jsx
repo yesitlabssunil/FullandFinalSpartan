@@ -714,7 +714,7 @@ export default function ResourceScreen() {
       {/* =========================================================================
           SECTION 3: ARTICLES / INSIGHTS GRID (References: Section3.jpg)
           ========================================================================= */}
-      {/* <section className="resource-insights-section">
+      <section className="resource-insights-section">
         <div className="section-inner-content">
           
           <div className="insights-header-container">
@@ -729,7 +729,7 @@ export default function ResourceScreen() {
 
           <BlogHorizontalScroll items={resourceData?.resources?.cards || []} />
         </div>
-      </section> */}
+      </section>
 
       {/* =========================================================================
           SECTION 7: AWARDS & RECOGNITION GRID (References: Section7.jpg)

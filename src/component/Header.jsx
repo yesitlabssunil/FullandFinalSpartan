@@ -80,7 +80,7 @@ const Header = () => {
                   `nav-link ${isActive ? "active" : ""}`
                 } to="/policies">
                   {/* Resources */}
-                  Policies
+                  Template Policy
                 </NavLink>
               </li>
             </ul>

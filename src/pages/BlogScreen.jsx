@@ -14,6 +14,8 @@ import { getBlogDetails } from "../redux/slices/secondSlice";
 import SEO from "../component/SEO";
 import BlogHorizontalScroll from "../component/BlogHorizontalScroll";
 
+import DOMPurify from "dompurify";
+
 const IMAGE_URL = import.meta.env.VITE_IMAGE_URL;
 
 const BlogScreen = () => {
@@ -36,9 +38,9 @@ const BlogScreen = () => {
   return (
     <>
       <SEO
-        title={blogDetails?.title || "Spartan Cyber Security Blogs"}
+        title={blogDetails?.currentArticle?.blog_details_seo_title || "Spartan Cyber Security Blogs"}
         description={
-          blogDetails?.sub_title || "Cybersecurity and compliance insights from Spartan Cyber Security."
+          blogDetails?.currentArticle?.blog_details_seo_desc || "Cybersecurity and compliance insights from Spartan Cyber Security."
         }
         url={`https://spartan-cs.com/blog/${slug}`}
       />
@@ -86,8 +88,16 @@ const BlogScreen = () => {
               {blogDetails?.currentArticle?.title}
             </h5>
             <div className="article-content">
+
               {blogDetails?.currentArticle?.paragraphs?.map((item, index) => (
-                <p key={index}>{item}</p>
+                <div
+                  key={index}
+                  dangerouslySetInnerHTML={{
+                    __html: DOMPurify.sanitize(item, {
+                      USE_PROFILES: { html: true },
+                    }),
+                  }}
+                />
               ))}
 
             </div>

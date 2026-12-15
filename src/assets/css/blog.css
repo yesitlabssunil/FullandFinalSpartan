@@ -1,193 +1,209 @@
 /* Blog Main Layout */
 .blog-main {
-    padding: 0px 0 80px;
-    background: #ffffff;
-  }
+  padding: 0px 0 80px;
+  background: #ffffff;
+}
 
 /* 1. This stretches 100% across the screen with zero margin */
 .blog-hero-fullwidth {
-    width: 100%;
-    margin: 0;
-    padding: 80px 0; 
-    
-    /* Creates the exact dark look with the deep red glow ambient effect on the far left */
-    background: radial-gradient(circle at 8% 50%, rgba(150, 10, 10, 0.45) 0%, rgba(0, 0, 0, 0) 50%), 
-                linear-gradient(to right, #0a0101 0%, #000000 100%);
-    background-color: #000000;
-  }
-  
-  /* 2. Keeps text left-aligned inside the wrapper */
-  .blog-hero-content {
-    text-align: left;
-  }
-  
-  /* 3. Styles the pill-shaped red/dark capsule badge for your breadcrumbs */
-  .blog-breadcrumb {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 600;
-    color: #ff2e2e;
-    margin-bottom: 25px;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    border: 1px solid rgba(255, 46, 46, 0.25);
-    padding: 5px 15px;
-    border-radius: 50px;
-    background: rgba(255, 0, 0, 0.04);
-  }
-  
-  .blog-breadcrumb .separator {
-    margin: 0 6px;
-    color: rgba(255, 255, 255, 0.2);
-  }
-  
-  /* 4. Turns the title into crisp white text */
-  .blog-hero-title {
-    font-family: 'Overused Grotesk', sans-serif;
-    font-size: 62px;
-    font-weight: 500;
-    color: #ffffff; 
-    margin-bottom: 20px;
-    line-height: 1.15;
-    letter-spacing: -0.01em;
-  }
-  .blog-hero-title3 {
-    max-width: 1000px;
-  }
-  
-  /* 5. Makes the description text soft grey so it reads beautifully on black */
-  .blog-hero-subtitle {
-    font-size: 1.15rem;
-    line-height: 1.4;
-    color: #FFFFFF; 
-    max-width: 760px;
-    margin-bottom: 0px;
-  }
+  width: 100%;
+  margin: 0;
+  padding: 80px 0;
 
-  .blog-hero-image {
-    width: 100%;
-    /* by sunil */
-    max-height: 550px;  
-    border-radius: 12px;
-    overflow: hidden;
-    margin-top: 40px;
-  }
-  .blog-hero-image img {
-    width: 100%;
-    /* height: auto; */
-    display: block;
-    /* sunil */
-    height: 550px;
-    object-fit: cover;
-    object-position: center center;
-  }
-  
-  /* Article Content */
-  .blog-article {
-    max-width: 100%;
-    margin-bottom: 70px;
-  }
-  .article-meta {
-    margin-bottom: 30px;
-    padding-bottom: 15px;
-    gap: 16px; 
-    /* border-bottom: 1px solid #eaeaea; */
-  }
+  /* Creates the exact dark look with the deep red glow ambient effect on the far left */
+  background: radial-gradient(circle at 8% 50%, rgba(150, 10, 10, 0.45) 0%, rgba(0, 0, 0, 0) 50%),
+    linear-gradient(to right, #0a0101 0%, #000000 100%);
+  background-color: #000000;
+}
 
-  .article-date {
-    display: inline-flex;
-    align-items: center; /* Vertically centers the line with the text */
-    gap: 12px; /* Controls the exact gap between the line and the word "MAR" */
-    font-size: 0.9rem;
-    color: #000000B2;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-  }
-  
-  /* Pseudo-element to render the line dynamically */
-  .article-date::before {
-    content: "";
-    display: inline-block;
-    width: 16px; /* Adjust this value to change the width of the line */
-    height: 2px; /* Thickness of the horizontal line */
-    background-color: #000000B2; /* Matches your text color automatically */
-    opacity: 0.6; /* Slight transparency matching the Figma design style */
-  }
+/* 2. Keeps text left-aligned inside the wrapper */
+.blog-hero-content {
+  text-align: left;
+}
 
-  .article-content p {
-    font-family: 'Geist', sans-serif;
-    font-size: 1rem;
-    line-height: 1.8;
-    color: #000000E5;
-    margin-bottom: 1.5rem;
-    
-  }
-  
-  /* "You also might like" Section with images */
-  .blog-related {
-    margin-top: 60px;
-    padding-top: 40px;
-    border-top: 2px solid #f0f0f0;
-  }
-  .related-title {
-    font-size: 1.8rem;
-    font-weight: 700;
-    color: #1a1a1a;
-    margin-bottom: 40px;
-    position: relative;
-    display: inline-block;
-  }
+/* 3. Styles the pill-shaped red/dark capsule badge for your breadcrumbs */
+.blog-breadcrumb {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #ff2e2e;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border: 1px solid rgba(255, 46, 46, 0.25);
+  padding: 5px 15px;
+  border-radius: 50px;
+  background: rgba(255, 0, 0, 0.04);
+}
 
-  .related-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 30px;
-  }
-  .related-card {
-    text-decoration: none;
-    background: #fff;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: all 0.3s ease;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-    border: 1px solid #eee;
-  }
+.blog-breadcrumb .separator {
+  margin: 0 6px;
+  color: rgba(255, 255, 255, 0.2);
+}
 
-  .related-card-image {
-    width: 100%;
-    height: 200px;
-    overflow: hidden;
-  }
-  .related-card-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.3s ease;
-  }
-  .related-card:hover .related-card-image img {
-    transform: scale(1.05);
-  }
-  .related-card-content {
-    padding: 20px;
-  }
-  .related-card-title {
-    font-size: 1.1rem;
-    font-weight: 600;
-    color: #1a1a1a;
-    margin: 0 0 10px 0;
-    line-height: 1.4;
-  }
-  .related-card-meta {
-    font-size: 0.75rem;
-    /* color: #ff1414; */
-    color: #000000B2;
-    font-weight: 500;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-  }
-  
-  /* Responsive */
+/* 4. Turns the title into crisp white text */
+.blog-hero-title {
+  font-family: 'Overused Grotesk', sans-serif;
+  font-size: 62px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 20px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.blog-hero-title3 {
+  max-width: 1000px;
+}
+
+/* 5. Makes the description text soft grey so it reads beautifully on black */
+.blog-hero-subtitle {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  color: #FFFFFF;
+  max-width: 760px;
+  margin-bottom: 0px;
+}
+
+.blog-hero-image {
+  width: 100%;
+  /* by sunil */
+  max-height: 550px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 40px;
+}
+
+.blog-hero-image img {
+  width: 100%;
+  /* height: auto; */
+  display: block;
+  /* sunil */
+  height: 550px;
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* Article Content */
+.blog-article {
+  max-width: 100%;
+  margin-bottom: 70px;
+}
+
+.article-meta {
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  gap: 16px;
+  /* border-bottom: 1px solid #eaeaea; */
+}
+
+.article-date {
+  display: inline-flex;
+  align-items: center;
+  /* Vertically centers the line with the text */
+  gap: 12px;
+  /* Controls the exact gap between the line and the word "MAR" */
+  font-size: 0.9rem;
+  color: #000000B2;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Pseudo-element to render the line dynamically */
+.article-date::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  /* Adjust this value to change the width of the line */
+  height: 2px;
+  /* Thickness of the horizontal line */
+  background-color: #000000B2;
+  /* Matches your text color automatically */
+  opacity: 0.6;
+  /* Slight transparency matching the Figma design style */
+}
+
+.article-content p {
+  font-family: 'Geist', sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #000000E5;
+  margin-bottom: 1.5rem;
+
+}
+
+/* "You also might like" Section with images */
+.blog-related {
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.related-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.related-card {
+  text-decoration: none;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee;
+}
+
+.related-card-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.related-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.related-card:hover .related-card-image img {
+  transform: scale(1.05);
+}
+
+.related-card-content {
+  padding: 20px;
+}
+
+.related-card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+}
+
+.related-card-meta {
+  font-size: 0.75rem;
+  /* color: #ff1414; */
+  color: #000000B2;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Responsive */
 /* ==========================================================================
    REPLACE YOUR EXISTING MEDIA QUERIES WITH THIS UPDATED BLOCK
    ========================================================================== */
@@ -196,72 +212,278 @@
   .blog-main {
     padding: 0px 0 60px;
   }
+
   /* CHANGED: Targets the new full-width container spacing */
   .blog-hero-fullwidth {
     padding: 60px 0;
   }
+
   .blog-hero-title {
     font-size: 2.5rem;
   }
+
   .blog-hero-subtitle {
     font-size: 1rem;
   }
+
   .related-grid {
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     gap: 20px;
   }
+
   .related-title {
     font-size: 1.6rem;
   }
 }
 
 @media (max-width: 768px) {
+
   /* CHANGED: Targets the new full-width container spacing for smaller screens */
   .blog-hero-fullwidth {
     padding: 50px 0;
   }
+
   .blog-hero-title {
     font-size: 2rem;
   }
+
   .blog-hero-subtitle {
     font-size: 0.95rem;
   }
+
   .article-content p {
     font-size: 0.95rem;
     line-height: 1.7;
   }
+
   .related-card-image {
     height: 180px;
   }
+
   .related-card-content {
     padding: 15px;
   }
+
   .related-card-title {
     font-size: 1rem;
   }
+
   /* Keeps your pill capsule badge looking clean on mobile devices */
   .blog-breadcrumb {
     font-size: 11px;
     padding: 4px 12px;
   }
 }
-  @media (max-width: 576px) {
-    .blog-hero-title {
-      font-size: 1.75rem;
-    }
-    .related-grid {
-      grid-template-columns: 1fr;
-    }
-    .related-title {
-      font-size: 1.4rem;
-    }
+
+@media (max-width: 576px) {
+  .blog-hero-title {
+    font-size: 1.75rem;
   }
 
-  .read-more-link{
-    text-decoration: none;
-    color: #000000B2
+  .related-grid {
+    grid-template-columns: 1fr;
   }
-  .read-more-link:hover{
-    /* text-decoration: none; */
-    color: red
+
+  .related-title {
+    font-size: 1.4rem;
   }
+}
+
+.read-more-link {
+  text-decoration: none;
+  color: #000000B2
+}
+
+.read-more-link:hover {
+  /* text-decoration: none; */
+  color: red
+}
+
+
+
+/* ==========for text editor==========  */
+.article-content {
+  line-height: 1.7;
+}
+
+.article-content p {
+  margin-bottom: 10px;
+}
+
+.article-content h1,
+.article-content h2,
+.article-content h3,
+.article-content h4 {
+  margin: 20px 0 12px;
+  font-weight: 700;
+}
+
+.article-content ul,
+.article-content ol {
+  padding-left: 25px;
+  margin-bottom: 16px;
+}
+
+.article-content li {
+  margin-bottom: 8px;
+}
+
+.article-content a {
+  text-decoration: underline;
+}
+
+.article-content blockquote {
+  margin: 16px 0;
+  padding-left: 16px;
+  border-left: 3px solid #ccc;
+}
+
+/* ==========for text editor==========  */
+
+
+/* ================fix card size ============  */
+
+/* ===== BLOG DETAIL: RELATED BLOG CARDS FIX ===== */
+
+.blog-related .blog-scroll-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.blog-related .blog-scroll-track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+.blog-related .insight-grid-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.blog-related .insight-grid-card>a {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.blog-related .insight-image-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  height: auto;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.blog-related .insight-image-wrapper img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.blog-related .insight-card-title {
+  color: #1a1a1a;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 16px 0;
+}
+
+.blog-related .insight-card-meta {
+  color: #000000B2;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blog-related .blog-scroll-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .blog-related .blog-scroll-track {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== END RELATED BLOG CARDS FIX ===== */
+
+/* ================fix card size ============  */
+
+/* ===== BLOG ARTICLE TABLE FIX ===== */
+.article-content figure.table,
+.article-content .table {
+  width: 100%;
+  overflow-x: auto;
+  margin: 24px 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.article-content table {
+  width: 100%;
+  min-width: 720px;
+  /* prevents columns from crushing together */
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+}
+
+/* Header row */
+.article-content table thead th {
+  background-color: #111111;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px 14px;
+  border: 1px solid #2b2b2b;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* Body cells: visible grid lines + spacing */
+.article-content table tbody td {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  text-align: left;
+  vertical-align: top;
+  background-color: #ffffff;
+}
+
+/* Alternate row shading for readability */
+.article-content table tbody tr:nth-child(even) td {
+  background-color: #f8f9fa;
+}
+
+/* Subtle hover highlight */
+.article-content table tbody tr:hover td {
+  background-color: #f1f5f9;
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+  .article-content table {
+    font-size: 14px;
+    min-width: 680px;
+  }
+
+  .article-content table thead th,
+  .article-content table tbody td {
+    padding: 10px 12px;
+  }
+}
+
+/* ===== END BLOG ARTICLE TABLE FIX ===== */

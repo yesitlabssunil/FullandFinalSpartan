@@ -20,8 +20,8 @@ import BlogHorizontalScroll from "../component/BlogHorizontalScroll";
 
 const ResourceDetailScreen = () => {
   const location = useLocation();
-  const resourceTitle = location.state?.title;
-  const resourceDescription = location.state?.description;
+  // const resourceTitle = location.state?.title;
+  // const resourceDescription = location.state?.description;
   const { slug } = useParams();
   const dispatch = useDispatch();
   const { resourceDetailScreenData } = useSelector((state) => state.home);
@@ -111,9 +111,8 @@ const ResourceDetailScreen = () => {
   return (
     <>
       <SEO
-        title={resourceTitle ||
-          "CMMC & Cybersecurity Resources for Federal Contractors"}
-        description={resourceDescription}
+        title={resourceDetailScreenData?.heroSection?.seo_title}
+        description={resourceDetailScreenData?.heroSection?.seo_desc}
         url={`https://spartan-cs.com/policy/${slug}`}
         schema={[
           faqSchema,
@@ -649,7 +648,7 @@ const ResourceDetailScreen = () => {
           )}
         </nav>
 
-        {/* <section className="resource-insights-section">
+        <section className="resource-insights-section">
           <div className="section-inner-content">
            
             <h2
@@ -663,7 +662,7 @@ const ResourceDetailScreen = () => {
 
             <BlogHorizontalScroll items={resourceDetailScreenData?.blogData?.cards} />
           </div>
-        </section> */}
+        </section>
 
       </div>
       <Footer />

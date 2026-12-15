@@ -206,7 +206,7 @@ const ApproachScreen = () => {
                 <Link to="/" style={{ textDecoration: "none" }}> <span style={{ color: "white" }}>Home</span></Link> <span className="separator">|</span>{" "}
                 <span>Approach</span>
               </div>
-              <h1 className="blog-hero-title">Our Cybersecurity Compliance Approach for CMMC</h1>
+              <h1 className="blog-hero-title">Our Cybersecurity Compliance Approach<br/> for CMMC</h1>
               <p className="blog-hero-subtitle">
                 Three operating disciplines and a disciplined four-stage program
                 - engineered to assessor expectations and operated by your team

@@ -27,9 +27,15 @@ import SEO from "../component/SEO";
 
 import { getFaqData, homeScreenData } from "../redux/slices/homeSlice";
 import BlogHorizontalScroll from "../component/BlogHorizontalScroll";
+
+import AssessmentModal from "../component/AssessmentModal";
+
 const IMAGE_URL = import.meta.env.VITE_IMAGE_URL;
 
 const HomeScreen = () => {
+
+  const [showAssessmentModal, setShowAssessmentModal] = useState(false);
+
   const dispatch = useDispatch();
   const { AllFaq, homeData, loading } = useSelector((state) => state.home);
 
@@ -535,13 +541,21 @@ const HomeScreen = () => {
         </div>
 
         <div className="solution-footer-action text-center">
-          <a
+          {/* <a
             href="https://lms.spartan-cs.com/"
             className="btn-white-secondary"
             target="_blank"
           >
             Start with an Assessment <i className="fas fa-arrow-right"></i>
-          </a>
+          </a> */}
+          <button
+            type="button"
+            onClick={() => setShowAssessmentModal(true)}
+            className="btn-white-secondary"
+            style={{border: "none"}}
+          >
+            Start with an Assessment <i className="fas fa-arrow-right"></i>
+          </button>
         </div>
       </section>
 
@@ -1290,13 +1304,13 @@ const HomeScreen = () => {
 
       </section>
 
-      {/* <section className="resources-section conpad">
+      <section className="resources-section conpad">
         <div className="text-center section-header-margin">
-     
+
           <span className="badge-red-pill">
             <span className="dot-red"></span>POLICIES
           </span>
-   
+
           <h2>
             {homeData?.resources?.title || "Compliance Intelligence that Keeps You Ahead"}
           </h2>
@@ -1308,14 +1322,14 @@ const HomeScreen = () => {
 
         <BlogHorizontalScroll items={safeArray(homeData?.resources?.cards)} />
 
-    
+
         <div className="policies-footer-action text-center">
           <Link to="/policies" className="btn-browse-policies">
             Browse all Policies <span className="arrow-icon">&rarr;</span>
           </Link>
         </div>
-    
-      </section> */}
+
+      </section>
 
       <section className="faq-section">
         <div className="faq-left-block">
@@ -1381,6 +1395,17 @@ const HomeScreen = () => {
       </section>
 
       <Footer />
+
+      // 4. Render the modal before closing your HomeScreen wrapper:
+      <AssessmentModal
+        isOpen={showAssessmentModal}
+        onClose={() => setShowAssessmentModal(false)}
+        redirectUrl="https://lms.spartan-cs.com/"
+      // You can replace these props once copy is finalized in Figma/API:
+      // heading="External Assessment Portal"
+      // subHeading="You are being redirected to the Spartan LMS Assessment Portal."
+      // paragraphs={["Your custom disclaimer text goes here..."]}
+      />
     </>
   );
 };
