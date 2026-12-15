@@ -60,10 +60,10 @@ const BlogScreen = () => {
               </div>
 
               <h1 className="blog-hero-title blog-hero-title3">
-                {blogDetails?.title}
+                {blogDetails?.currentArticle?.title}
               </h1>
               <p className="blog-hero-subtitle">
-                {blogDetails?.sub_title}
+                {/* {blogDetails?.sub_title} */}
                 {/* {blogDetails?.["sub-title"]} */}
               </p>
             </div>
