@@ -84,9 +84,9 @@ const BlogScreen = () => {
                 {blogDetails?.currentArticle?.date}
               </span>
             </div>
-            <h5 style={{ marginTop: "1.5rem" }}>
+            {/* <h5 style={{ marginTop: "1.5rem" }}>
               {blogDetails?.currentArticle?.title}
-            </h5>
+            </h5> */}
             <div className="article-content">
 
               {blogDetails?.currentArticle?.paragraphs?.map((item, index) => (
